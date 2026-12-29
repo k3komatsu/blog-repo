@@ -65,3 +65,8 @@ paginate: 6
 
 timezone: Asia/Tokyo
 future: true
+
+exclude:
+  - AGENTS.md
+  - docs
+
